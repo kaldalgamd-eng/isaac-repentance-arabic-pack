@@ -33,12 +33,12 @@
 
 ---
 
-## 3. إضافة REPENTOGON النظيفة (`1.0.12e` — اختيارية لمود الأقفال)
-بما إن موقع REPENTOGON الرسمي صار يوزع مشغّل `Repentance+` فقط، وفّرت لك هنا النسخة الرسمية النظيفة والمفحوصة لنسخة **`Repentance` العادية (`v1.7.9b`)** عشان تفعّل تتبع الحفظ التلقائي والقائمة الرئيسية في مود الأقفال:
+## 3. إضافة REPENTOGON النظيفة بضغطة زر (`1.0.12e` — اختيارية لمود الأقفال)
+بما إن موقع REPENTOGON الرسمي صار يوزع مشغّل `Repentance+` فقط، وفّرت لك هنا النسخة الرسمية النظيفة لنسخة **`Repentance` العادية (`v1.7.9b`)** مع مثبّت تلقائي بضغطة زر مثل التعريب:
 
-- **[صفحة شرح وتحميل REPENTOGON النظيفة والتحقق من البصمة (`REPENTOGON.md`)](REPENTOGON.md)**
-- **تحميل مباشر للأرشيف المفحوص (`REPENTOGON-1.0.12e.zip`):**  
-  https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON-1.0.12e.zip
+- **[صفحة شرح وتحميل REPENTOGON والتأكد من البصمة (`REPENTOGON.md`)](REPENTOGON.md)**
+- **تحميل سريع بضغطة زر (`REPENTOGON_1.0.12e_OneClick.zip` — شغّل `Install_REPENTOGON.bat` بعد فك الضغط):**  
+  https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON_1.0.12e_OneClick.zip
 
 ---
 
@@ -48,4 +48,4 @@
   - Arabic Item Guide & Encyclopedia (`v1.4.1`, `F9` / `F8` Auto-HUD / `F10`): https://steamcommunity.com/sharedfiles/filedetails/?id=3848286219
   - Arabic Unlocks & Challenges Guide (`v1.1.0`, `F7` / `R3+Start`): https://steamcommunity.com/sharedfiles/filedetails/?id=3851461021
 - **Full Native Arabic Pack ZIP:** https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/The_Binding_of_Isaac_Arabic_Pack.zip (run `Install_Arabic.bat`; use `Uninstall_Arabic.bat` anytime to revert).
-- **Verified `REPENTOGON 1.0.12e` Mirror (`Standard Repentance v1.7.9b`):** See [`REPENTOGON.md`](REPENTOGON.md) or download directly: https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON-1.0.12e.zip
+- **One-Click Clean `REPENTOGON 1.0.12e` (`Standard Repentance v1.7.9b`):** See [`REPENTOGON.md`](REPENTOGON.md) or download directly: https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON_1.0.12e_OneClick.zip

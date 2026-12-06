@@ -2,13 +2,22 @@
 
 إذا تلعب **The Binding of Isaac: Repentance** العادية (`v1.7.9b`) ومطفي إضافة `Repentance+` عشان موداتك والتعريب، أكيد لاحظت إن موقع REPENTOGON الرسمي صار يحمّل المشغّل الجديد حق `Repentance+` فقط ولا يرضى يشتغل على نسختك.
 
-عشان ما تتوه بين صفحات الإصدارات القديمة، حطيت لك هنا آخر نسخة رسمية تشتغل على **`Repentance` العادية (`1.0.12e`)** بالضبط كما نزلت من المطورين، بدون أي تعديل أو إضافات.
+عشان ما تتوه في الإصدارات القديمة أو تنقل الملفات يدوي، سويت لك **حزمة تثبيت سريعة بضغطة زر** تماماً مثل حزمة التعريب: تتعرف تلقائياً على مجلد اللعبة، تتأكد من بصمة الملف الأصلية، وتركّب لك **`REPENTOGON 1.0.12e`** الرسمية النظيفة بدون أي تعديل.
 
 ---
 
-## التحميل المباشر
-- **تحميل الأرشيف النظيف (`REPENTOGON-1.0.12e.zip`):**  
-  https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON-1.0.12e.zip
+## التحميل السريع (تثبيت بضغطة زر)
+- **تحميل حزمة التثبيت بضغطة زر (`REPENTOGON_1.0.12e_OneClick.zip`):**  
+  https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON_1.0.12e_OneClick.zip
+
+### طريقة التثبيت:
+1. تأكد أن اللعبة **مغلقة تماماً**، وأن إضافة `Repentance+` مو عليها صح في Steam (`Properties -> DLC`).
+2. حمّل الملف وفك الضغط عنه.
+3. شغّل ملف **`Install_REPENTOGON.bat`** — بيتعرف تلقائياً على مجلد اللعبة، يتحقق من البصمة، ويثبّت الإضافة!
+4. افتح اللعبة من Steam واستمتع — بتلاحظ قائمة `REPENTOGON` طلعت فوق في الشاشة الرئيسية.
+
+### طريقة الإزالة (بضغطة واحدة):
+- شغّل ملف **`Uninstall_REPENTOGON.bat`** داخل نفس المجلد لو بغيت تشيل الإضافة وترجع اللعبة أصلية بدون ما تمس ملفات الحفظ أو التعريب.
 
 > **تنبيه سريع:**  
 > - إذا كنت تلعب بإضافة **`Repentance+` مفعّلة**، هذا الملف مو لك — حمّل المشغّل الحديث من الموقع الرسمي: https://repentogon.com  
@@ -16,34 +25,30 @@
 
 ---
 
-## كيف تركّبها؟ (3 خطوات)
-1. **سكّر اللعبة** تماماً، وتأكد في Steam إن `Repentance+` مو عليها صح (`Properties -> DLC`).
-2. **فك ضغط** ملف `REPENTOGON-1.0.12e.zip` مباشر داخل مجلد اللعبة الرئيسي (المجلد اللي فيه `isaac-ng.exe`)، غالباً يكون مساره:  
-   `...\SteamLibrary\steamapps\common\The Binding of Isaac Rebirth\`
-3. **شغّل اللعبة** كالمعتاد — بتلاحظ قائمة `REPENTOGON` طلعت فوق في الشاشة الرئيسية.
-
-*(وإذا بغيت تشيلها مستقبلاً بدون ما تمس ملفات حفظك: احذف ملفات `dsound.*`, `freetype.dll`, `libzhl.dll`, `Lua5.4.dll`, `zhlREPENTOGON.dll`, `rgon_changelog.txt`, `repentogon.log`, `zhl.log` ومجلدات `resources-repentogon` و `resources/scripts/repentogon_*` وملفات `enums_ex.lua`, `main_ex.lua`, `pysireffer.py`.)*
-
----
-
 ## تطمّن من ناحية الأمان والنظافة
-الأرشيف مأخوذ مباشرة من [الإصدار الرسمي `1.0.12e` على GitHub فريق TeamREPENTOGON](https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12e) (مشروع مفتوح المصدر برخصة `GPL-2.0`).  
-- فحصت الأرشيف وكامل الـ `37` ملف داخله بعد فك الضغط عبر **Windows Defender** وكانت النتيجة **0 تهديدات (`found no threats`)**.
-- ما فيه ولا ملف تنفيذي أو سكربت تشغيل (`.exe`, `.bat`, `.ps1`) — مجرد ملفات اللعبة والـ DLLs الرسمية.
-- *(ملاحظة طبيعية: أحياناً بعض برامج الحماية تشك في ملفات حقن المودات مثل `dsound.dll` بشكل احترازي؛ تقدر تتأكد بنفسك بمطابقة بصمة `SHA-256` تحت.)*
+الأرشيف الداخلي مأخوذ مباشرة من [الإصدار الرسمي `1.0.12e` على GitHub فريق TeamREPENTOGON](https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12e) (مشروع مفتوح المصدر برخصة `GPL-2.0`) بدون أي تعديل، مع سكربت تثبيت نصي واضح تقدر تقرأه بنفسك.  
+- فحصت حزمة التثبيت كاملةً وكامل الـ `37` ملف داخلياً عبر **Windows Defender** وكانت النتيجة **0 تهديدات (`found no threats`)**.
+- سكربت التثبيت يتحقق تلقائياً من مطابقة بصمة `SHA-256` الرسمية قبل فك الضغط وما يلمس ملفات حفظك أبداً.
+- *(ملاحظة طبيعية: أحياناً بعض برامج الحماية تشك في ملفات حقن المودات مثل `dsound.dll` بشكل احترازي؛ تقدر تتأكد بنفسك بمطابقة البصمات تحت.)*
 
 <details>
-<summary>للي حاب يتأكد بنفسه: بصمات SHA-256 وتفاصيل الفحص (مطابقة 100% للأصل)</summary>
+<summary>للي حاب يحمّل يدوياً أو يتأكد بنفسه من بصمات SHA-256 وتفاصيل الفحص</summary>
 
-- **بصمة الأرشيف الرسمي (`SHA-256` — مطابقة لملف `hash.txt` الرسمي في مستودع المطورين):**
+- **تحميل الأرشيف الخام اليدوي (`REPENTOGON-1.0.12e.zip` — بدون سكربت التثبيت):**  
+  https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON-1.0.12e.zip
+- **بصمة حزمة التثبيت بضغطة زر (`REPENTOGON_1.0.12e_OneClick.zip`):**
+  ```text
+  f2278909957a87c9bf9bf707cc74e98bd02fd2f3c6028f14678af0b1910cd530
+  ```
+- **بصمة الأرشيف الرسمي الداخلي (`REPENTOGON-1.0.12e.zip` — مطابقة 100% لملف `hash.txt` الرسمي):**
   ```text
   13cb8cd2ef72a5b11dcc67615215386d270f723f68808567db807d40063f5861
   ```
 - **أمر التحقق في PowerShell على جهازك:**
   ```powershell
-  (Get-FileHash -Algorithm SHA256 .\REPENTOGON-1.0.12e.zip).Hash.ToLower()
+  (Get-FileHash -Algorithm SHA256 .\REPENTOGON_1.0.12e_OneClick.zip).Hash.ToLower()
   ```
-- **ملف البصمة المباشر:** [`REPENTOGON-1.0.12e.sha256.txt`](REPENTOGON-1.0.12e.sha256.txt)
+- **ملف البصمة المباشر للأرشيف الرسمي:** [`REPENTOGON-1.0.12e.sha256.txt`](REPENTOGON-1.0.12e.sha256.txt)
 
 | الملف | الحجم | SHA-256 |
 |---|---:|---|
@@ -58,8 +63,8 @@
 ---
 
 ### Quick English Note
-Unmodified mirror of the official **REPENTOGON `1.0.12e`** release (`GPL-2.0`) for **Standard Repentance (`v1.7.9b`, without `Repentance+`)**:
-- **Direct ZIP:** https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON-1.0.12e.zip
+One-click installer for the unmodified official **REPENTOGON `1.0.12e`** release (`GPL-2.0`) on **Standard Repentance (`v1.7.9b`, without `Repentance+`)**:
+- **One-Click Installer ZIP:** https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON_1.0.12e_OneClick.zip
+- Extract and run **`Install_REPENTOGON.bat`** (auto-detects your Steam Isaac folder, verifies official SHA-256 before extraction, and installs cleanly; run **`Uninstall_REPENTOGON.bat`** to remove).
 - **Official Upstream:** https://github.com/TeamREPENTOGON/REPENTOGON/releases/tag/1.0.12e
-- **Repentance+ Users:** Grab the latest Launcher from https://repentogon.com instead.
-- Extract cleanly into your `The Binding of Isaac Rebirth\` folder next to `isaac-ng.exe` while the game is closed. Scanned clean (`0` threats, exact upstream SHA-256 match).
+- **Repentance+ Users:** Use the latest Launcher at https://repentogon.com instead.
