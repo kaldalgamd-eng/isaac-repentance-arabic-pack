@@ -28,7 +28,7 @@
 
 **طريقة التثبيت:**
 1. فك الضغط عن الملف، وسكّر اللعبة تماماً.
-2. شغّل **`Install_Arabic.bat`** — يتعرّف على مجلد اللعبة تلقائياً، يأخذ نسخة احتياطية، ويفعّل العربية مباشرةً (والإنجليزية تبقى موجودة وتقدر تبدّل بينها بأي وقت من `Options -> Language`).
+2. شغّل **`Install_Arabic.bat`** — يتعرّف على مجلد اللعبة تلقائياً (سواء كنت تلعبها على **Steam** أو **Epic Games** أو **GOG**)، يأخذ نسخة احتياطية، ويفعّل العربية مباشرةً (والإنجليزية تبقى موجودة وتقدر تبدّل بينها بأي وقت من `Options -> Language`).
 3. ولو بغيت ترجع اللعبة أصلية كما كانت، شغّل **`Uninstall_Arabic.bat`**.
 
 ---
@@ -47,5 +47,5 @@
 - **Steam Workshop Mods:**
   - Arabic Item Guide & Encyclopedia (`v1.4.1`, `F9` / `F8` Auto-HUD / `F10`): https://steamcommunity.com/sharedfiles/filedetails/?id=3848286219
   - Arabic Unlocks & Challenges Guide (`v1.1.0`, `F7` / `R3+Start`): https://steamcommunity.com/sharedfiles/filedetails/?id=3851461021
-- **Full Native Arabic Pack ZIP:** https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/The_Binding_of_Isaac_Arabic_Pack.zip (run `Install_Arabic.bat`; use `Uninstall_Arabic.bat` anytime to revert).
+- **Full Native Arabic Pack ZIP:** https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/The_Binding_of_Isaac_Arabic_Pack.zip (auto-detects **Steam, Epic Games, and GOG** — run `Install_Arabic.bat`; use `Uninstall_Arabic.bat` anytime to revert).
 - **One-Click Clean `REPENTOGON 1.0.12e` (`Standard Repentance v1.7.9b`):** See [`REPENTOGON.md`](REPENTOGON.md) or download directly: https://github.com/kaldalgamd-eng/isaac-repentance-arabic-pack/raw/main/REPENTOGON_1.0.12e_OneClick.zip
